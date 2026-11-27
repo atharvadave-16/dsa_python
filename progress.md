@@ -14,7 +14,7 @@ Goal: strengthen patterns after NeetCode 150
 - [x] sort colours
 - [x] single number
 - [x] hamming distance
-- [ ] Extra-12
+- [x] power fo 2
 - [ ] Extra-13
 - [ ] Extra-14
 - [ ] Extra-15
