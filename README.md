@@ -8,7 +8,7 @@
 ---
 
 ## 📊 Progress
-**Solved:** 74/ 200  
+**Solved:** 75/ 200  
 **Current Streak:** 1 days  
 **Last Updated:** nov 2026
 

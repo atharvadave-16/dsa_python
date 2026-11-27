@@ -13,7 +13,7 @@ Goal: strengthen patterns after NeetCode 150
 - [x] matrix diagonal sum
 - [x] sort colours
 - [x] single number
-- [ ] Extra-11
+- [x] hamming distance
 - [ ] Extra-12
 - [ ] Extra-13
 - [ ] Extra-14
