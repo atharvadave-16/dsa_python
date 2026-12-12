@@ -16,7 +16,7 @@ Goal: strengthen patterns after NeetCode 150
 - [x] hamming distance
 - [x] power fo 2
 - [x] majority element
-- [ ] Extra-14
+- [x] roman to integer
 - [ ] Extra-15
 - [ ] Extra-16
 - [ ] Extra-17
