@@ -8,8 +8,8 @@
 ---
 
 ## 📊 Progress
-**Solved:** 79/ 200  
-**Current Streak:** 6 days  
+**Solved:** 80/ 200  
+**Current Streak:** 7 days  
 **Last Updated:** nov 2026
 
 > Rule: Code daily, even if it’s only 1 problem.

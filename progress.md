@@ -17,7 +17,7 @@ Goal: strengthen patterns after NeetCode 150
 - [x] power fo 2
 - [x] majority element
 - [x] roman to integer
-- [ ] Extra-15
+- [x] longest common prefix
 - [ ] Extra-16
 - [ ] Extra-17
 - [ ] Extra-18
